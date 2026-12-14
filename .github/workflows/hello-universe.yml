@@ -9,4 +9,4 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: Advanced-Github-Actions-JavaScript-Action@main
+      - uses: ahmedessamelhorishy/Advanced-Github-Actions-JavaScript-Action@main
